@@ -1,0 +1,6 @@
+{
+  "name": "Sanea's 16th Birthday Surprise",
+  "description": "ของขวัญเซอร์ไพรส์วันเกิดอายุครบ 16 ปีสำหรับซาเนีย ในธีม Sanrio สุดอบอุ่น พร้อมเค้กเป่าเทียน จดหมายอวยพร และสตูดิโอแต่งเพลง",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

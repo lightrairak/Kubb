@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Mali", cursive, sans-serif;
+    --font-sans: "Anuphan", sans-serif;
+    --ink-plum: #5a3b4d;
+    --ink-rose: #c84b82;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink-plum);
+    background-color: #ffe8f2;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-mali {
+    font-family: var(--font-display);
+  }
+}
+
+.font-anuphan {
+  font-family: "Anuphan", sans-serif;
+}
+
+.font-mali {
+  font-family: "Mali", cursive, sans-serif;
+}
+
+.kawaii-bg {
+  background: linear-gradient(
+    145deg,
+    #ffdce9 0%,
+    #fff6eb 34%,
+    #f1e4ff 68%,
+    #e2f2ff 100%
+  );
+}
+
+.letter-lined-paper {
+  background-color: #fffdf7;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(200, 75, 130, 0.12) 35px,
+    rgba(200, 75, 130, 0.12) 36px
+  );
+  background-position-y: 10px;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-10px) translateX(4px);
+  }
+}
+
+@keyframes twinkleStar {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(12deg);
+  }
+}
+
+@keyframes riseGentle {
+  0% {
+    transform: translateY(105vh) translateX(0px) scale(0.8) rotate(-8deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.68;
+  }
+  100% {
+    transform: translateY(-12vh) translateX(18px) scale(1.08) rotate(10deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flameFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) scaleX(1) rotate(-2deg);
+  }
+  33% {
+    transform: scaleY(1.08) scaleX(0.94) rotate(2deg);
+  }
+  66% {
+    transform: scaleY(0.94) scaleX(1.04) rotate(-1deg);
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0.75;
+    transform: translateY(0px) translateX(0px) scale(0.6);
+  }
+  50% {
+    opacity: 0.48;
+    transform: translateY(-20px) translateX(5px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-42px) translateX(-4px) scale(1.5);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkleStar 3.2s ease-in-out infinite;
+}
+
+.animate-rise-gentle {
+  animation: riseGentle var(--rise-duration, 14s) linear infinite;
+}
+
+.animate-flame {
+  animation: flameFlicker 0.65s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-smoke {
+  animation: smokeRise 1.6s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-twinkle,
+  .animate-rise-gentle,
+  .animate-flame {
+    animation: none !important;
+  }
+}
